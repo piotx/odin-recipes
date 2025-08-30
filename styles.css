@@ -1,0 +1,16 @@
+.recipes li {
+    list-style-type: none;
+    padding: 10px;
+}
+
+a {
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 800;
+    color: darkblue;
+}
+
+ul {
+    margin: 0;
+    padding: 0;
+}
